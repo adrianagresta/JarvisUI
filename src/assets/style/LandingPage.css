@@ -1,0 +1,22 @@
+#jarvis-output {
+    display: flex;
+    flex-grow: 1;
+}
+
+.jarvis-input-container {
+    display: flex;
+    flex-direction: row;
+    align-items: stretch;
+}
+
+.jarvis-input-container textarea {
+    display: flex;
+    flex-grow: 1;
+    resize: vertical;
+    height: 110px;
+}
+
+.send-button {
+    padding: 0 12px;
+    white-space: nowrap;
+}
